@@ -1,0 +1,49 @@
+name: Update Workout Consistency Heatmap
+
+on:
+  schedule:
+    - cron: '30 7 * * *' # Daily at 07:30 UTC (04:30 America/Fortaleza)
+  push:
+    paths:
+      - '.github/workflows/update-workout-heatmap.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Checkout workout-heatmap generator
+        uses: actions/checkout@v4
+        with:
+          repository: luthiano/workout-heatmap
+          path: _generator
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate Light & Dark workout heatmap SVGs
+        env:
+          # Configure Settings > Secrets and variables > Actions > Variables > WORKOUT_JSON_URL
+          # with your public GitHub Gist raw URL (from fit2cal/extras/ExportHeatmapGist.gs).
+          # Falls back to workout-heatmap's demo dataset until configured.
+          WORKOUT_JSON_URL: ${{ vars.WORKOUT_JSON_URL || 'https://raw.githubusercontent.com/luthiano/workout-heatmap/main/demo-data.json' }}
+        run: |
+          mkdir -p assets
+          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-light.svg --theme=light --palette=teal --lang=en --totals=true
+          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-dark.svg --theme=dark --palette=teal --lang=en --totals=true
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/workout-heatmap-light.svg assets/workout-heatmap-dark.svg
+          git diff --cached --quiet || git commit -m "chore: refresh workout consistency heatmap SVGs"
+          git push
