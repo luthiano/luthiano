@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Luthiano Vasconcelos — Privacy-First Open Source, Civic Tech &amp; ESG, Endurance Telemetry">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#101b27"/>
+      <stop offset="100%" stop-color="#0d2532"/>
+    </linearGradient>
+    <linearGradient id="nameDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc"/>
+      <stop offset="100%" stop-color="#58e1ef"/>
+    </linearGradient>
+    <linearGradient id="pulseDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ac7d8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#34d2e2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2ac7d8" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .wave { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 3.2s ease-in-out infinite alternate; }
+      .dot1 { animation: pulse 2.4s ease-in-out infinite; }
+      .dot2 { animation: pulse 2.4s ease-in-out 0.6s infinite; }
+      .dot3 { animation: pulse 2.4s ease-in-out 1.2s infinite; }
+      @keyframes draw { 0% { stroke-dashoffset: 420; } 100% { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.38; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .wave, .dot1, .dot2, .dot3 { animation: none; stroke-dashoffset: 0; opacity: 0.9; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="209" rx="18" fill="url(#bgDark)" stroke="#26384d"/>
+  <g transform="translate(650, 26)">
+    <rect x="0" y="0" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="22" y="0" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="44" y="0" width="16" height="16" rx="4" fill="#0c6b77" class="dot1"/>
+    <rect x="66" y="0" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="88" y="0" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="110" y="0" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="132" y="0" width="16" height="16" rx="4" fill="#34d2e2" class="dot2"/>
+    <rect x="154" y="0" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="176" y="0" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="0" y="22" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="22" y="22" width="16" height="16" rx="4" fill="#0e95a5" class="dot2"/>
+    <rect x="44" y="22" width="16" height="16" rx="4" fill="#34d2e2"/>
+    <rect x="66" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="88" y="22" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="110" y="22" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="132" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="154" y="22" width="16" height="16" rx="4" fill="#34d2e2" class="dot3"/>
+    <rect x="176" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="0" y="44" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="22" y="44" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="44" y="44" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="66" y="44" width="16" height="16" rx="4" fill="#34d2e2" class="dot1"/>
+    <rect x="88" y="44" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="110" y="44" width="16" height="16" rx="4" fill="#0e95a5" class="dot3"/>
+    <rect x="132" y="44" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="154" y="44" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="176" y="44" width="16" height="16" rx="4" fill="#34d2e2"/>
+    <rect x="0" y="66" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="22" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="44" y="66" width="16" height="16" rx="4" fill="#0d444d"/>
+    <rect x="66" y="66" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="88" y="66" width="16" height="16" rx="4" fill="#34d2e2" class="dot2"/>
+    <rect x="110" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
+    <rect x="132" y="66" width="16" height="16" rx="4" fill="#1b2838"/>
+    <rect x="154" y="66" width="16" height="16" rx="4" fill="#0e95a5"/>
+    <rect x="176" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
+  </g>
+  <path class="wave" d="M 650 156 L 690 156 L 704 134 L 718 172 L 734 122 L 750 164 L 764 148 L 788 156 L 842 156" fill="none" stroke="url(#pulseDark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f" x="842" y="180" text-anchor="end" font-size="10.5" font-weight="600" fill="#7f9bb3">luthiano.com · MIT Open Source</text>
+  <rect x="34" y="28" width="234" height="24" rx="12" fill="rgba(42,199,216,0.12)" stroke="rgba(42,199,216,0.35)"/>
+  <circle cx="48" cy="40" r="4" fill="#34d2e2" class="dot1"/>
+  <text class="f" x="59" y="44" font-size="11" font-weight="700" letter-spacing="0.4" fill="#63e4f2">FORTALEZA, BRAZIL · OPEN SOURCE</text>
+  <text class="f" x="34" y="96" font-size="36" font-weight="800" letter-spacing="-0.8" fill="url(#nameDark)">Luthiano Vasconcelos</text>
+  <text class="f" x="34" y="126" font-size="15.5" font-weight="500" fill="#a8bed1">Building zero-backend, privacy-first tools for sports telemetry &amp; civic tech.</text>
+  <g transform="translate(34, 148)">
+    <rect x="0" y="0" width="136" height="28" rx="14" fill="#162333" stroke="#293d54"/>
+    <text class="f" x="68" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Privacy by Design</text>
+    <rect x="146" y="0" width="138" height="28" rx="14" fill="#162333" stroke="#293d54"/>
+    <text class="f" x="215" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Endurance &amp; .FIT</text>
+    <rect x="294" y="0" width="142" height="28" rx="14" fill="#162333" stroke="#293d54"/>
+    <text class="f" x="365" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Accessibility &amp; ESG</text>
+    <rect x="446" y="0" width="128" height="28" rx="14" fill="#162333" stroke="#293d54"/>
+    <text class="f" x="510" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Zero Backend</text>
+  </g>
+</svg>
