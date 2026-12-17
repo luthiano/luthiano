@@ -1,84 +1,155 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Luthiano Vasconcelos — Privacy-First Open Source, Civic Tech &amp; ESG, Endurance Telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Luthiano Vasconcelos — First of His Name in the GitHub Realm, 7th Son of a 7th Son, Breaker of Bureaucracy, Builder of Clean Code &amp; Keeper of 8h Sleep. Runs on Heavy Metal &amp; Zone 2.">
+  <title>Luthiano Vasconcelos — GitHub Realm Console</title>
   <defs>
-    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
       <stop offset="55%" stop-color="#101b27"/>
-      <stop offset="100%" stop-color="#0d2532"/>
+      <stop offset="100%" stop-color="#0d2431"/>
     </linearGradient>
-    <linearGradient id="nameDark" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f0f6fc"/>
       <stop offset="100%" stop-color="#58e1ef"/>
     </linearGradient>
-    <linearGradient id="pulseDark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2ac7d8" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#34d2e2" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#2ac7d8" stop-opacity="0.15"/>
+    <linearGradient id="eqGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0c6b77"/>
+      <stop offset="55%" stop-color="#18aebc"/>
+      <stop offset="100%" stop-color="#58e1ef"/>
     </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ac7d8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#58e1ef" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2ac7d8" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="235" rx="16"/>
+    </clipPath>
     <style>
-      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-      .wave { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 3.2s ease-in-out infinite alternate; }
-      .dot1 { animation: pulse 2.4s ease-in-out infinite; }
-      .dot2 { animation: pulse 2.4s ease-in-out 0.6s infinite; }
-      .dot3 { animation: pulse 2.4s ease-in-out 1.2s infinite; }
-      @keyframes draw { 0% { stroke-dashoffset: 420; } 100% { stroke-dashoffset: 0; } }
-      @keyframes pulse { 0%, 100% { opacity: 0.38; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .wave, .dot1, .dot2, .dot3 { animation: none; stroke-dashoffset: 0; opacity: 0.9; } }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .wave {
+        stroke-dasharray: 290;
+        stroke-dashoffset: 290;
+        animation: drawWave 2.8s ease-in-out infinite alternate;
+      }
+      .pulse { animation: pulseDot 1.8s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      @keyframes eqBounce {
+        0% { transform: scaleY(0.32); }
+        50% { transform: scaleY(1.0); }
+        100% { transform: scaleY(0.55); }
+      }
+      @keyframes drawWave {
+        0% { stroke-dashoffset: 290; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .eq-bar { animation: none !important; transform: scaleY(0.85); }
+        .wave { animation: none; stroke-dashoffset: 0; }
+        .pulse, .cursor { animation: none; opacity: 0.9; }
+      }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="209" rx="18" fill="url(#bgDark)" stroke="#26384d"/>
-  <g transform="translate(650, 26)">
-    <rect x="0" y="0" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="22" y="0" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="44" y="0" width="16" height="16" rx="4" fill="#0c6b77" class="dot1"/>
-    <rect x="66" y="0" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="88" y="0" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="110" y="0" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="132" y="0" width="16" height="16" rx="4" fill="#34d2e2" class="dot2"/>
-    <rect x="154" y="0" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="176" y="0" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="0" y="22" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="22" y="22" width="16" height="16" rx="4" fill="#0e95a5" class="dot2"/>
-    <rect x="44" y="22" width="16" height="16" rx="4" fill="#34d2e2"/>
-    <rect x="66" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="88" y="22" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="110" y="22" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="132" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="154" y="22" width="16" height="16" rx="4" fill="#34d2e2" class="dot3"/>
-    <rect x="176" y="22" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="0" y="44" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="22" y="44" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="44" y="44" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="66" y="44" width="16" height="16" rx="4" fill="#34d2e2" class="dot1"/>
-    <rect x="88" y="44" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="110" y="44" width="16" height="16" rx="4" fill="#0e95a5" class="dot3"/>
-    <rect x="132" y="44" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="154" y="44" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="176" y="44" width="16" height="16" rx="4" fill="#34d2e2"/>
-    <rect x="0" y="66" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="22" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="44" y="66" width="16" height="16" rx="4" fill="#0d444d"/>
-    <rect x="66" y="66" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="88" y="66" width="16" height="16" rx="4" fill="#34d2e2" class="dot2"/>
-    <rect x="110" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
-    <rect x="132" y="66" width="16" height="16" rx="4" fill="#1b2838"/>
-    <rect x="154" y="66" width="16" height="16" rx="4" fill="#0e95a5"/>
-    <rect x="176" y="66" width="16" height="16" rx="4" fill="#0c6b77"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base card -->
+    <rect x="0.5" y="0.5" width="879" height="235" rx="16" fill="url(#bg)"/>
+
+    <!-- Console top bar -->
+    <rect x="0" y="0" width="880" height="36" fill="#111923"/>
+    <line x1="0" y1="36" x2="880" y2="36" stroke="#223347" stroke-width="1"/>
+
+    <!-- Window dots -->
+    <circle cx="22" cy="18" r="5" fill="#f87171" fill-opacity="0.85"/>
+    <circle cx="38" cy="18" r="5" fill="#fbbf24" fill-opacity="0.85"/>
+    <circle cx="54" cy="18" r="5" fill="#34d399" fill-opacity="0.85"/>
+
+    <!-- Console path -->
+    <text class="mono" x="72" y="22" font-size="11.5" font-weight="600" fill="#7f9bb3">~/github-realm/seventh-son.sh</text>
+
+    <!-- Status pill (top right) -->
+    <rect x="656" y="8" width="204" height="20" rx="10" fill="rgba(42,199,216,0.12)" stroke="rgba(42,199,216,0.34)"/>
+    <circle class="pulse" cx="668" cy="18" r="3.5" fill="#34d2e2"/>
+    <text class="mono" x="678" y="21.5" font-size="10" font-weight="700" fill="#63e4f2">BUREAUCRACY: 0% · SLEEP: 8h</text>
+
+    <!-- Left column: Name & Witty Tagline -->
+    <text class="sans" x="28" y="77" font-size="33" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">Luthiano Vasconcelos</text>
+    <text class="sans" x="28" y="101" font-size="13.5" font-weight="500" fill="#a8bed1">Running to the Hills in Zone 2 — debugging bureaucracy at 140 BPM.</text>
+
+    <!-- Production Loop code card -->
+    <rect x="28" y="116" width="554" height="102" rx="11" fill="#0b131d" stroke="#22354a"/>
+    <text class="mono" x="44" y="135" font-size="11" fill="#6e8aa3">// 7th Son of a 7th Son · Production Loop</text>
+
+    <text class="mono" x="44" y="154" font-size="11.8" fill="#7f9bb3">
+      <tspan fill="#58e1ef" font-weight="700">while</tspan><tspan> (!dead) &#123;</tspan>
+    </text>
+    <text class="mono" x="44" y="172" font-size="11.8" fill="#7f9bb3">
+      <tspan xml:space="preserve">  </tspan><tspan fill="#58e1ef" font-weight="700">try</tspan><tspan> &#123; </tspan><tspan fill="#e6f1fa" font-weight="600">simplify()</tspan><tspan>; </tspan><tspan fill="#e6f1fa" font-weight="600">breakBureaucracy()</tspan><tspan>; &#125;</tspan>
+    </text>
+    <text class="mono" x="44" y="190" font-size="11.8" fill="#7f9bb3">
+      <tspan xml:space="preserve">  </tspan><tspan fill="#58e1ef" font-weight="700">finally</tspan><tspan> &#123; </tspan><tspan fill="#e6f1fa" font-weight="600">play</tspan><tspan>(</tspan><tspan fill="#fb923c" font-weight="700">IRON_MAIDEN</tspan><tspan>); </tspan><tspan fill="#e6f1fa" font-weight="600">train</tspan><tspan>(</tspan><tspan fill="#fb923c" font-weight="700">ZONE_2</tspan><tspan>); </tspan><tspan fill="#e6f1fa" font-weight="600">sleep</tspan><tspan>(</tspan><tspan fill="#34d399" font-weight="700">8*3600</tspan><tspan>); &#125;</tspan>
+    </text>
+    <text class="mono" x="44" y="208" font-size="11.8" fill="#7f9bb3">&#125;</text>
+    <rect class="cursor" x="56" y="198" width="7" height="12" rx="1.5" fill="#34d2e2"/>
+
+    <!-- Right column: Telemetry & Metal HUD -->
+    <!-- Module 1: Heavy Metal Equalizer -->
+    <rect x="602" y="50" width="252" height="64" rx="10" fill="#121d2b" stroke="#24374d"/>
+    <text class="mono" x="616" y="65" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#7f9bb3">HEAVY METAL EQ</text>
+    <text class="mono" x="840" y="65" text-anchor="end" font-size="9.5" font-weight="700" fill="#34d2e2">VOL 11</text>
+    <rect x="618" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="618" y="88" width="11" height="16" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.95s ease-in-out 0.00s infinite alternate;"/>
+    <rect x="636" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="636" y="77" width="11" height="27" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.80s ease-in-out 0.15s infinite alternate;"/>
+    <rect x="654" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="654" y="82" width="11" height="22" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 1.10s ease-in-out 0.30s infinite alternate;"/>
+    <rect x="672" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="672" y="73" width="11" height="31" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.75s ease-in-out 0.10s infinite alternate;"/>
+    <rect x="690" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="690" y="79" width="11" height="25" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.90s ease-in-out 0.45s infinite alternate;"/>
+    <rect x="708" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="708" y="71" width="11" height="33" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.70s ease-in-out 0.22s infinite alternate;"/>
+    <rect x="726" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="726" y="84" width="11" height="20" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 1.05s ease-in-out 0.50s infinite alternate;"/>
+    <rect x="744" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="744" y="74" width="11" height="30" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.85s ease-in-out 0.18s infinite alternate;"/>
+    <rect x="762" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="762" y="81" width="11" height="23" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.92s ease-in-out 0.36s infinite alternate;"/>
+    <rect x="780" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="780" y="76" width="11" height="28" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.78s ease-in-out 0.08s infinite alternate;"/>
+    <rect x="798" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="798" y="87" width="11" height="17" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 1.00s ease-in-out 0.40s infinite alternate;"/>
+    <rect x="816" y="70" width="11" height="34" rx="3" fill="#1a2838"/>
+    <rect class="eq-bar" x="816" y="92" width="11" height="12" rx="3" fill="url(#eqGrad)" style="transform-box:fill-box;transform-origin:bottom;animation:eqBounce 0.88s ease-in-out 0.25s infinite alternate;"/>
+
+    <!-- Module 2: Zone 2 Heart Rate Monitor -->
+    <rect x="602" y="122" width="252" height="48" rx="10" fill="#121d2b" stroke="#24374d"/>
+    <line x1="614" y1="149" x2="842" y2="149" stroke="#1c2c3d" stroke-width="1" stroke-dasharray="3 3"/>
+    <text class="mono" x="616" y="136" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#7f9bb3">ZONE 2 · AEROBIC</text>
+    <circle class="pulse" cx="791" cy="132.5" r="2.8" fill="#34d2e2"/>
+    <text class="mono" x="840" y="136" text-anchor="end" font-size="9.5" font-weight="700" fill="#34d2e2">140 BPM</text>
+    <path class="wave" d="M 616 154 L 656 154 L 668 144 L 678 161 L 690 137 L 702 159 L 714 148 L 748 154 L 774 154 L 786 144 L 796 160 L 808 139 L 818 158 L 828 150 L 842 154"
+          fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Module 3: 8h Sleep + Bureaucracy 404 -->
+    <rect x="602" y="178" width="121" height="40" rx="9" fill="#121d2b" stroke="#24374d"/>
+    <text class="mono" x="612" y="192" font-size="8.5" font-weight="700" fill="#7f9bb3">8h SLEEP</text>
+    <rect x="612" y="198" width="101" height="14" rx="4" fill="rgba(42,199,216,0.16)"/>
+    <text class="mono" x="662.5" y="208" text-anchor="middle" font-size="8.5" font-weight="700" fill="#63e4f2">PROTECTED</text>
+
+    <rect x="733" y="178" width="121" height="40" rx="9" fill="#121d2b" stroke="#24374d"/>
+    <text class="mono" x="743" y="192" font-size="8.5" font-weight="700" fill="#7f9bb3">BUREAUCRACY</text>
+    <rect x="743" y="198" width="101" height="14" rx="4" fill="rgba(248,113,113,0.16)"/>
+    <text class="mono" x="793.5" y="208" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fca5a5">404 NOT FOUND</text>
   </g>
-  <path class="wave" d="M 650 156 L 690 156 L 704 134 L 718 172 L 734 122 L 750 164 L 764 148 L 788 156 L 842 156" fill="none" stroke="url(#pulseDark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text class="f" x="842" y="180" text-anchor="end" font-size="10.5" font-weight="600" fill="#7f9bb3">luthiano.com · MIT Open Source</text>
-  <rect x="34" y="28" width="234" height="24" rx="12" fill="rgba(42,199,216,0.12)" stroke="rgba(42,199,216,0.35)"/>
-  <circle cx="48" cy="40" r="4" fill="#34d2e2" class="dot1"/>
-  <text class="f" x="59" y="44" font-size="11" font-weight="700" letter-spacing="0.4" fill="#63e4f2">FORTALEZA, BRAZIL · OPEN SOURCE</text>
-  <text class="f" x="34" y="96" font-size="36" font-weight="800" letter-spacing="-0.8" fill="url(#nameDark)">Luthiano Vasconcelos</text>
-  <text class="f" x="34" y="126" font-size="15.5" font-weight="500" fill="#a8bed1">Building zero-backend, privacy-first tools for sports telemetry &amp; civic tech.</text>
-  <g transform="translate(34, 148)">
-    <rect x="0" y="0" width="136" height="28" rx="14" fill="#162333" stroke="#293d54"/>
-    <text class="f" x="68" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Privacy by Design</text>
-    <rect x="146" y="0" width="138" height="28" rx="14" fill="#162333" stroke="#293d54"/>
-    <text class="f" x="215" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Endurance &amp; .FIT</text>
-    <rect x="294" y="0" width="142" height="28" rx="14" fill="#162333" stroke="#293d54"/>
-    <text class="f" x="365" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Accessibility &amp; ESG</text>
-    <rect x="446" y="0" width="128" height="28" rx="14" fill="#162333" stroke="#293d54"/>
-    <text class="f" x="510" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9eaf7">Zero Backend</text>
-  </g>
+
+  <!-- Outer stroke -->
+  <rect x="0.5" y="0.5" width="879" height="235" rx="16" fill="none" stroke="#26384d"/>
 </svg>
