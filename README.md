@@ -1,3 +1,7 @@
+<p align="right">
+  <sub>🇺🇸 <b>English</b> · <a href="./README.pt-BR.md">🇧🇷 Português</a></sub>
+</p>
+
 <div align="center">
   <a href="https://luthiano.com">
     <picture>

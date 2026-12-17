@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Luthiano Vasconcelos — Código Aberto com Privacidade, Tecnologia Cívica e ESG, Telemetria Esportiva">
+  <title>Luthiano Vasconcelos — Ferramentas sem servidor e privadas para esportes e tecnologia cívica</title>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7fafe"/>
+      <stop offset="55%" stop-color="#eef7fa"/>
+      <stop offset="100%" stop-color="#e3f3f7"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#123456"/>
+      <stop offset="100%" stop-color="#009aab"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#009aab" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#009aab" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#123456" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .wave {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 420;
+        animation: draw 3.2s ease-in-out infinite alternate;
+      }
+      .dot1 { animation: pulse 2.4s ease-in-out infinite; }
+      .dot2 { animation: pulse 2.4s ease-in-out 0.6s infinite; }
+      .dot3 { animation: pulse 2.4s ease-in-out 1.2s infinite; }
+      @keyframes draw {
+        0% { stroke-dashoffset: 420; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.38; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave, .dot1, .dot2, .dot3 { animation: none; stroke-dashoffset: 0; opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="209" rx="18" fill="url(#bgLight)" stroke="#cfe0ec"/>
+
+  <!-- Decorative subtle heatmap mosaic (right side) -->
+  <g transform="translate(650, 26)">
+    <rect x="0" y="0" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="22" y="0" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="44" y="0" width="16" height="16" rx="4" fill="#63d2dc" class="dot1"/>
+    <rect x="66" y="0" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="88" y="0" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="110" y="0" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="132" y="0" width="16" height="16" rx="4" fill="#007582" class="dot2"/>
+    <rect x="154" y="0" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="176" y="0" width="16" height="16" rx="4" fill="#18aebc"/>
+
+    <rect x="0" y="22" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="22" y="22" width="16" height="16" rx="4" fill="#18aebc" class="dot2"/>
+    <rect x="44" y="22" width="16" height="16" rx="4" fill="#007582"/>
+    <rect x="66" y="22" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="88" y="22" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="110" y="22" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="132" y="22" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="154" y="22" width="16" height="16" rx="4" fill="#007582" class="dot3"/>
+    <rect x="176" y="22" width="16" height="16" rx="4" fill="#63d2dc"/>
+
+    <rect x="0" y="44" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="22" y="44" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="44" y="44" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="66" y="44" width="16" height="16" rx="4" fill="#007582" class="dot1"/>
+    <rect x="88" y="44" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="110" y="44" width="16" height="16" rx="4" fill="#18aebc" class="dot3"/>
+    <rect x="132" y="44" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="154" y="44" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="176" y="44" width="16" height="16" rx="4" fill="#007582"/>
+
+    <rect x="0" y="66" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="22" y="66" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="44" y="66" width="16" height="16" rx="4" fill="#bcecf0"/>
+    <rect x="66" y="66" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="88" y="66" width="16" height="16" rx="4" fill="#007582" class="dot2"/>
+    <rect x="110" y="66" width="16" height="16" rx="4" fill="#63d2dc"/>
+    <rect x="132" y="66" width="16" height="16" rx="4" fill="#dce8f0"/>
+    <rect x="154" y="66" width="16" height="16" rx="4" fill="#18aebc"/>
+    <rect x="176" y="66" width="16" height="16" rx="4" fill="#63d2dc"/>
+  </g>
+
+  <!-- Animated telemetry waveform accent -->
+  <path class="wave" d="M 650 156 L 690 156 L 704 134 L 718 172 L 734 122 L 750 164 L 764 148 L 788 156 L 842 156"
+        fill="none" stroke="url(#pulseGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f" x="842" y="180" text-anchor="end" font-size="10.5" font-weight="600" fill="#526a80">luthiano.com · Código Aberto MIT</text>
+
+  <!-- Eyebrow pill -->
+  <rect x="34" y="28" width="256" height="24" rx="12" fill="#e1f4f7" stroke="#b3e5eb"/>
+  <circle cx="48" cy="40" r="4" fill="#009aab" class="dot1"/>
+  <text class="f" x="59" y="44" font-size="11" font-weight="700" letter-spacing="0.4" fill="#006d7a">FORTALEZA, BRASIL · CÓDIGO ABERTO</text>
+
+  <!-- Name & Subtitle -->
+  <text class="f" x="34" y="96" font-size="36" font-weight="800" letter-spacing="-0.8" fill="url(#accentGrad)">Luthiano Vasconcelos</text>
+  <text class="f" x="34" y="126" font-size="15.5" font-weight="500" fill="#3a5268">Ferramentas sem servidor e privadas para esportes e tecnologia cívica.</text>
+
+  <!-- Focus tags -->
+  <g transform="translate(34, 148)">
+    <rect x="0" y="0" width="142" height="28" rx="14" fill="#ffffff" stroke="#c8dbe8"/>
+    <text class="f" x="71" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#123456">Privacidade na Base</text>
+
+    <rect x="152" y="0" width="134" height="28" rx="14" fill="#ffffff" stroke="#c8dbe8"/>
+    <text class="f" x="219" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#123456">Endurance &amp; .FIT</text>
+
+    <rect x="296" y="0" width="158" height="28" rx="14" fill="#ffffff" stroke="#c8dbe8"/>
+    <text class="f" x="375" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#123456">Acessibilidade &amp; ESG</text>
+
+    <rect x="464" y="0" width="118" height="28" rx="14" fill="#ffffff" stroke="#c8dbe8"/>
+    <text class="f" x="523" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#123456">Sem Servidor</text>
+  </g>
+</svg>

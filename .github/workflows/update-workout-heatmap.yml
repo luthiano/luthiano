@@ -16,20 +16,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout workout-heatmap generator
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: luthiano/workout-heatmap
           path: _generator
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '22'
 
-      - name: Generate Light & Dark workout heatmap SVGs
+      - name: Generate Bilingual Light & Dark workout heatmap SVGs
         env:
           # Configure Settings > Secrets and variables > Actions > Variables > WORKOUT_JSON_URL
           # with your public GitHub Gist raw URL (from fit2cal/extras/ExportHeatmapGist.gs).
@@ -39,11 +39,13 @@ jobs:
           mkdir -p assets
           node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-light.svg --theme=light --palette=teal --lang=en --totals=true
           node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-dark.svg --theme=dark --palette=teal --lang=en --totals=true
+          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-pt-light.svg --theme=light --palette=teal --lang=pt-BR --totals=true
+          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-pt-dark.svg --theme=dark --palette=teal --lang=pt-BR --totals=true
 
       - name: Commit updated SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/workout-heatmap-light.svg assets/workout-heatmap-dark.svg
-          git diff --cached --quiet || git commit -m "chore: refresh workout consistency heatmap SVGs"
+          git add assets/workout-heatmap-light.svg assets/workout-heatmap-dark.svg assets/workout-heatmap-pt-light.svg assets/workout-heatmap-pt-dark.svg
+          git diff --cached --quiet || git commit -m "chore: refresh bilingual workout consistency heatmap SVGs"
           git push
