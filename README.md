@@ -35,7 +35,7 @@
 </div>
 
 <p align="center">
-  <sub>Want a workout consistency graph like this on your own GitHub Profile README or website? Check out <a href="https://github.com/luthiano/workout-heatmap"><b>workout-heatmap</b></a>.😉</sub>
+  <sub>Want a workout consistency graph like this on your own GitHub Profile README or website? Use the <a href="https://github.com/marketplace/actions/workout-heatmap"><b>Workout Heatmap</b></a> GitHub Action.😉</sub>
 </p>
 
 ---
@@ -55,11 +55,12 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🔥 <a href="https://github.com/luthiano/workout-heatmap">workout-heatmap</a></h4>
+      <h4>🔥 <a href="https://github.com/luthiano/workout-heatmap">Workout Heatmap</a></h4>
       <p>
         Zero-dependency GitHub-style workout consistency Web Component (<code>&lt;workout-heatmap&gt;</code>), iframe embed &amp; dark/light static SVG generator for personal websites, Notion, and GitHub Profile READMEs.
       </p>
       <p>
+        <a href="https://github.com/marketplace/actions/workout-heatmap"><img src="https://img.shields.io/github/v/release/luthiano/workout-heatmap?style=flat-square&label=GitHub%20Marketplace&logo=githubactions&logoColor=white&color=2088FF" alt="GitHub Marketplace" /></a>
         <a href="https://luthiano.com/workout-heatmap/"><img src="https://img.shields.io/badge/Live_Demo-009aab?style=flat-square" alt="Live Demo" /></a>
       </p>
     </td>

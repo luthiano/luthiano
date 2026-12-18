@@ -35,7 +35,7 @@
 </div>
 
 <p align="center">
-  <sub>Quer um mapa de consistência de treinos como este no seu perfil do GitHub ou site pessoal? Conheça o <a href="https://github.com/luthiano/workout-heatmap"><b>workout-heatmap</b></a>.</sub>
+  <sub>Quer um mapa de consistência de treinos como este no seu perfil do GitHub ou site pessoal? Use a GitHub Action <a href="https://github.com/marketplace/actions/workout-heatmap"><b>Workout Heatmap</b></a>.</sub>
 </p>
 
 ---
@@ -55,11 +55,12 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🔥 <a href="https://github.com/luthiano/workout-heatmap">workout-heatmap</a></h4>
+      <h4>🔥 <a href="https://github.com/luthiano/workout-heatmap">Workout Heatmap</a></h4>
       <p>
         Web Component estilo GitHub sem dependências (<code>&lt;workout-heatmap&gt;</code>), incorporação via iframe e gerador de SVG estático claro/escuro para sites pessoais, Notion e perfis do GitHub.
       </p>
       <p>
+        <a href="https://github.com/marketplace/actions/workout-heatmap"><img src="https://img.shields.io/github/v/release/luthiano/workout-heatmap?style=flat-square&label=GitHub%20Marketplace&logo=githubactions&logoColor=white&color=2088FF" alt="GitHub Marketplace" /></a>
         <a href="https://luthiano.com/workout-heatmap/"><img src="https://img.shields.io/badge/Demo_ao_Vivo-009aab?style=flat-square" alt="Demo ao Vivo" /></a>
       </p>
     </td>

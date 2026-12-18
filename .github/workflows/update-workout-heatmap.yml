@@ -1,4 +1,4 @@
-name: Update Workout Consistency Heatmap
+name: Update Workout Heatmap
 
 on:
   schedule:
@@ -21,9 +21,8 @@ jobs:
       # Configure Settings > Secrets and variables > Actions > Variables > WORKOUT_JSON_URL
       # with your public GitHub Gist raw URL (from fit2cal/extras/ExportHeatmapGist.gs).
       # Falls back to the built-in synthetic demo dataset until configured.
-      # After publishing Release v1.0.0 + tag v1 on GitHub Marketplace, switch @main to @v1.
       - name: Generate English Workout Heatmap SVGs (Light & Dark)
-        uses: luthiano/workout-heatmap@main
+        uses: luthiano/workout-heatmap@v1
         with:
           source: ${{ vars.WORKOUT_JSON_URL || 'demo' }}
           output-light: assets/workout-heatmap-light.svg
@@ -33,7 +32,7 @@ jobs:
           totals: 'true'
 
       - name: Generate Portuguese Workout Heatmap SVGs (Light & Dark)
-        uses: luthiano/workout-heatmap@main
+        uses: luthiano/workout-heatmap@v1
         with:
           source: ${{ vars.WORKOUT_JSON_URL || 'demo' }}
           output-light: assets/workout-heatmap-pt-light.svg
