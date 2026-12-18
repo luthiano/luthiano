@@ -18,29 +18,29 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v7
 
-      - name: Checkout workout-heatmap generator
-        uses: actions/checkout@v7
+      # Configure Settings > Secrets and variables > Actions > Variables > WORKOUT_JSON_URL
+      # with your public GitHub Gist raw URL (from fit2cal/extras/ExportHeatmapGist.gs).
+      # Falls back to the built-in synthetic demo dataset until configured.
+      # After publishing Release v1.0.0 + tag v1 on GitHub Marketplace, switch @main to @v1.
+      - name: Generate English Workout Heatmap SVGs (Light & Dark)
+        uses: luthiano/workout-heatmap@main
         with:
-          repository: luthiano/workout-heatmap
-          path: _generator
+          source: ${{ vars.WORKOUT_JSON_URL || 'demo' }}
+          output-light: assets/workout-heatmap-light.svg
+          output-dark: assets/workout-heatmap-dark.svg
+          palette: teal
+          lang: en
+          totals: 'true'
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
+      - name: Generate Portuguese Workout Heatmap SVGs (Light & Dark)
+        uses: luthiano/workout-heatmap@main
         with:
-          node-version: '22'
-
-      - name: Generate Bilingual Light & Dark workout heatmap SVGs
-        env:
-          # Configure Settings > Secrets and variables > Actions > Variables > WORKOUT_JSON_URL
-          # with your public GitHub Gist raw URL (from fit2cal/extras/ExportHeatmapGist.gs).
-          # Falls back to workout-heatmap's demo dataset until configured.
-          WORKOUT_JSON_URL: ${{ vars.WORKOUT_JSON_URL || 'https://raw.githubusercontent.com/luthiano/workout-heatmap/main/demo-data.json' }}
-        run: |
-          mkdir -p assets
-          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-light.svg --theme=light --palette=teal --lang=en --totals=true
-          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-dark.svg --theme=dark --palette=teal --lang=en --totals=true
-          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-pt-light.svg --theme=light --palette=teal --lang=pt-BR --totals=true
-          node _generator/adapters/svg-badge/generate-svg.mjs "$WORKOUT_JSON_URL" assets/workout-heatmap-pt-dark.svg --theme=dark --palette=teal --lang=pt-BR --totals=true
+          source: ${{ vars.WORKOUT_JSON_URL || 'demo' }}
+          output-light: assets/workout-heatmap-pt-light.svg
+          output-dark: assets/workout-heatmap-pt-dark.svg
+          palette: teal
+          lang: pt-BR
+          totals: 'true'
 
       - name: Commit updated SVGs if changed
         run: |
