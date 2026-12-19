@@ -7,7 +7,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-pt-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-pt-light.svg" />
-      <img alt="Luthiano Vasconcelos — Código Aberto com Privacidade, Tecnologia Cívica e ESG, Telemetria Esportiva" src="./assets/hero-pt-light.svg" width="100%" />
+      <img alt="Luthiano Vasconcelos" src="./assets/hero-pt-light.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -73,9 +73,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚖️ <a href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker">Legislação Compilada do TRE-CE Linker</a></h4>
+      <h4>⚖️ <a href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker">Legislação Compilada do TRE-CE</a></h4>
       <p>
-        Extensão de código aberto para Chrome e Edge (Manifest V3) que consulta APIs públicas de dados abertos legislativos para buscar e inserir links oficiais de normas diretamente em editores web.
+        Extensão de código aberto para Chrome e Edge (Manifest V3) que consulta APIs públicas de dados abertos legislativos (<code>www.tre-ce.jus.br</code> para buscar e inserir links de normas diretamente em editores web.
       </p>
     </td>
   </tr>
@@ -100,6 +100,6 @@ flowchart LR
 
 <p align="center">
   <sub>
-   Todos os repositórios aqui são projetos pessoais independentes de código aberto.
+   Todos os repositórios aqui são projetos pessoais de código aberto.
   </sub>
 </p>
