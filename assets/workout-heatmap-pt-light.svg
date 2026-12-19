@@ -3,7 +3,7 @@
   <rect x="0.5" y="0.5" width="813" height="245" rx="14" fill="#ffffff" stroke="#dde6f0"/>
   <circle cx="25" cy="24" r="4" fill="#008796"/>
   <text class="t" x="36" y="28" font-size="14.5" font-weight="700" fill="#0f2236">Consistência de Treinos</text>
-  <text class="t" x="794" y="28" text-anchor="end" font-size="11.5" font-weight="600" fill="#5b7083">332 treinos · Últimos 12 meses</text>
+  <text class="t" x="794" y="28" text-anchor="end" font-size="11.5" font-weight="600" fill="#5b7083">333 treinos · Últimos 12 meses</text>
   <rect x="20.0" y="42" width="186.0" height="42" rx="9" fill="#f7f9fc" stroke="#dde6f0"/>
   <text class="t" x="31.0" y="58" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#5b7083">DIAS ATIVOS</text>
   <text class="t" x="31.0" y="76" font-size="14.5" font-weight="800" fill="#0f2236">216</text>
@@ -12,7 +12,7 @@
   <text class="t" x="227.0" y="76" font-size="14.5" font-weight="800" fill="#0f2236">278,3 h</text>
   <rect x="412.0" y="42" width="186.0" height="42" rx="9" fill="#f7f9fc" stroke="#dde6f0"/>
   <text class="t" x="423.0" y="58" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#5b7083">DISTÂNCIA</text>
-  <text class="t" x="423.0" y="76" font-size="14.5" font-weight="800" fill="#0f2236">1107,0 km</text>
+  <text class="t" x="423.0" y="76" font-size="14.5" font-weight="800" fill="#0f2236">1118,0 km</text>
   <rect x="608.0" y="42" width="186.0" height="42" rx="9" fill="#f7f9fc" stroke="#dde6f0"/>
   <text class="t" x="619.0" y="58" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#5b7083">MAIOR SEQUÊNCIA</text>
   <text class="t" x="619.0" y="76" font-size="14.5" font-weight="800" fill="#0f2236">15 dias</text>
@@ -32,7 +32,6 @@
   <text class="t" x="20" y="141" font-size="10" fill="#5b7083">Seg</text>
   <text class="t" x="20" y="169" font-size="10" fill="#5b7083">Qua</text>
   <text class="t" x="20" y="197" font-size="10" fill="#5b7083">Sex</text>
-  <rect x="52" y="188" width="11" height="11" rx="2.5" fill="#18aebc"><title>2025-12-19: 60 min</title></rect>
   <rect x="52" y="202" width="11" height="11" rx="2.5" fill="#007582"><title>2025-12-20: 212 min, 12.1 km</title></rect>
   <rect x="66" y="118" width="11" height="11" rx="2.5" fill="#007582"><title>2025-12-21: 124 min</title></rect>
   <rect x="66" y="132" width="11" height="11" rx="2.5" fill="#007582"><title>2025-12-22: 122 min</title></rect>
@@ -396,8 +395,9 @@
   <rect x="780" y="146" width="11" height="11" rx="2.5" fill="#18aebc"><title>2026-12-15: 53 min</title></rect>
   <rect x="780" y="160" width="11" height="11" rx="2.5" fill="#007582"><title>2026-12-16: 117 min, 16 km</title></rect>
   <rect x="780" y="174" width="11" height="11" rx="2.5" fill="#e8eff5"><title>2026-12-17: 0</title></rect>
-  <rect x="780" y="188" width="11" height="11" rx="2.5" fill="#e8eff5"><title>2026-12-18: 0</title></rect>
-  <text class="t" x="20" y="234" font-size="10" fill="#5b7083">🏃‍♂️ Corrida  ·  🚶 Caminhada  ·  🏅 Outros  ·  🏋️ Musculação   ·   Atualizado 2026-12-18</text>
+  <rect x="780" y="188" width="11" height="11" rx="2.5" fill="#18aebc"><title>2026-12-18: 62 min, 11 km</title></rect>
+  <rect x="780" y="202" width="11" height="11" rx="2.5" fill="#e8eff5"><title>2026-12-19: 0</title></rect>
+  <text class="t" x="20" y="234" font-size="10" fill="#5b7083">🏃‍♂️ Corrida  ·  🚶 Caminhada  ·  🏅 Outros  ·  🏋️ Musculação   ·   Atualizado 2026-12-19</text>
   <text class="t" x="686" y="234" font-size="10" fill="#5b7083">Menos</text>
   <rect x="720" y="225" width="10" height="10" rx="2.5" fill="#e8eff5"/>
   <rect x="733" y="225" width="10" height="10" rx="2.5" fill="#bcecf0"/>
