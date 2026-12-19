@@ -7,7 +7,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Luthiano Vasconcelos — Privacy-First Open Source, Civic Tech & ESG, Endurance Telemetry" src="./assets/hero-light.svg" width="100%" />
+      <img alt="Luthiano Vasconcelos" src="./assets/hero-light.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -73,9 +73,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚖️ <a href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker">TRE-CE Legislação Compilada Linker</a></h4>
+      <h4>⚖️ <a href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker">Legislação Compilada do TRE-CE</a></h4>
       <p>
-        Open-source Chrome &amp; Edge (Manifest V3) extension querying public open-data legislation APIs to quickly search and insert official norm links directly into web editors.
+        Open-source Chrome &amp; Edge (Manifest V3) extension querying public open-data legislation APIs (<code>www.tre-ce.jus.br</code>) to quickly search and insert norm links directly into web editors.
       </p>
     </td>
   </tr>
@@ -100,6 +100,6 @@ flowchart LR
 
 <p align="center">
   <sub>
-    All repositories here are independent personal open-source projects.
+    All repositories here are personal open-source projects.
   </sub>
 </p>
